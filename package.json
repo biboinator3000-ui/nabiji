@@ -1,0 +1,38 @@
+{
+  "name": "finaluri-proeqti",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "build": "vite build frontend",
+    "dev": "concurrently -k \"node backend/server.js --local\" \"vite frontend\"",
+    "start": "node backend/server.js",
+    "test": "npx --yes newman@6.2.3 run tests/postman.json"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/noto-sans-georgian": "^5.3.2",
+    "bcrypt": "^6.0.0",
+    "cors": "^2.8.6",
+    "dotenv": "^18.0.10",
+    "express": "^5.3.0",
+    "express-rate-limit": "^8.7.6",
+    "helmet": "^9.0.0",
+    "jsonwebtoken": "^9.0.3",
+    "lucide-react": "^1.94.0",
+    "mongoose": "^9.13.6",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1",
+    "react-router-dom": "^7.18.8",
+    "zod": "^4.6.7"
+  },
+  "devDependencies": {
+    "concurrently": "^10.1.0",
+    "mongodb-memory-server-core": "^12.1.0",
+    "prettier": "^3.10.3",
+    "vite": "^8.4.4"
+  },
+  "private": true
+}
